@@ -20,3 +20,5 @@ spec:
         image: shaikmustafa/cycle
         ports:
         - containerPort: 80
+
+          all the changes are reflecting in jenkings dashboard
